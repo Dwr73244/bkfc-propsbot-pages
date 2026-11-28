@@ -4,8 +4,8 @@
   "nickname": "THE VOODO CHILD",
   "division": "Featherweight",
   "bkfc_record": {
-    "wins": 1,
-    "losses": 1,
+    "wins": 3,
+    "losses": 2,
     "draws": 0,
     "kos": null
   },
@@ -85,5 +85,5 @@
     "https://www.bkfc.com/fighters/brandon-meneses"
   ],
   "last_updated": "2026-07-31",
-  "history_last_verified": "2026-08-15T08:33:04.911Z"
+  "history_last_verified": "2026-11-28T16:45:40.954Z"
 }

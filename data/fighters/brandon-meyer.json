@@ -5,7 +5,7 @@
   "division": "Lightweight",
   "bkfc_record": {
     "wins": 3,
-    "losses": 4,
+    "losses": 5,
     "draws": 0,
     "kos": 1
   },
@@ -98,5 +98,5 @@
   "last_updated": "2026-07-31",
   "elo": 1479,
   "elo_peak": 1523,
-  "history_last_verified": "2026-08-15T08:33:10.734Z"
+  "history_last_verified": "2026-11-28T16:45:45.514Z"
 }

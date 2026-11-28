@@ -86,8 +86,8 @@
       "method": "KO",
       "round": 2,
       "time": "00:34",
-      "opponent": "Douglas (Harry) Coltrane",
-      "opponent_slug": "douglas-harry-coltrane",
+      "opponent": "Douglas Coltrane",
+      "opponent_slug": "douglas-coltrane",
       "result": "L",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/blake-lacaze"
@@ -100,5 +100,5 @@
   "last_updated": "2026-07-31",
   "elo": 1500,
   "elo_peak": 1522,
-  "history_last_verified": "2026-08-14T09:13:18.196Z"
+  "history_last_verified": "2026-11-28T16:45:29.084Z"
 }

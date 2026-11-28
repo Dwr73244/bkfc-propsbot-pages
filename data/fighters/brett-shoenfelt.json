@@ -6,7 +6,7 @@
   "division": "Welterweight",
   "bkfc_record": {
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "draws": 0,
     "kos": null
   },
@@ -48,9 +48,9 @@
       "method": "Unanimous Decision",
       "round": 3,
       "time": "02:00",
-      "opponent": "Brett Shoenfelt",
-      "opponent_slug": "brett-shoenfelt",
-      "result": "W",
+      "opponent": "Christian Fayne",
+      "opponent_slug": "christian-fayne",
+      "result": "L",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/brett-shoenfelt"
     }
@@ -59,7 +59,7 @@
     "https://www.bkfc.com/fighters/brett-shoenfelt"
   ],
   "last_updated": "2026-04-17",
-  "history_last_verified": "2026-09-16T13:16:12.916Z",
+  "history_last_verified": "2026-11-28T16:45:43.661Z",
   "elo": 1475,
   "elo_peak": 1500
 }

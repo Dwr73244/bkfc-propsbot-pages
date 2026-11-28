@@ -1,6 +1,6 @@
 {
   "event_slug": "bkfc-bkfsea-bruise-cruise",
-  "generated_at": "2026-11-27T17:51:28.517Z",
+  "generated_at": "2026-11-28T16:46:01.403Z",
   "model_version": "0.1.0",
   "model_description": "Transparent factor-based scoring. Weights: BKFC record 18%, recent form 14%, KO rate 13%, age 12%, reach 10%, MMA background 8%, style matchup 8%, activity 7%, cut susceptibility 6%, strength of schedule 5%, experience 5%, height 4%. Combined via normalized weighted sum → logistic. Pseudo-bayesian record smoothing. Activity + cut susceptibility + strength-of-schedule derived from event history. Style matchup uses manually curated style_tags. Outputs: advantage_a/b (0-100 per fighter, sums to 100) and predictability (0-100 aggregate trust metric).",
   "bouts": [
@@ -120,9 +120,9 @@
       "fighter_a_slug": "nathan-rivera",
       "fighter_b_slug": "tba",
       "prediction": {
-        "prob_a": 0.6286,
-        "prob_b": 0.3714,
-        "raw_score": 0.2024,
+        "prob_a": 0.6345,
+        "prob_b": 0.3655,
+        "raw_score": 0.2121,
         "favorite_slug": "nathan-rivera",
         "confidence": "Low",
         "advantage_a": 63,
@@ -176,10 +176,10 @@
           },
           {
             "name": "Opponent Quality",
-            "value_a": "25%",
+            "value_a": "30%",
             "value_b": "—",
             "edge_slug": "tba",
-            "edge_strength": 0.5,
+            "edge_strength": 0.4,
             "weight": 0.04,
             "display": "Tba tougher schedule"
           },
@@ -1137,9 +1137,9 @@
           {
             "name": "Opponent Quality",
             "value_a": "79%",
-            "value_b": "75%",
+            "value_b": "80%",
             "edge_slug": null,
-            "edge_strength": 0.071,
+            "edge_strength": 0.029,
             "weight": 0.04,
             "display": "Similar schedule"
           },
@@ -1329,14 +1329,14 @@
       "fighter_a_slug": "nathan-rivera",
       "fighter_b_slug": "brandon-meneses",
       "prediction": {
-        "prob_a": 0.6266,
-        "prob_b": 0.3734,
-        "raw_score": 0.199,
+        "prob_a": 0.5996,
+        "prob_b": 0.4004,
+        "raw_score": 0.1553,
         "favorite_slug": "nathan-rivera",
         "confidence": "Low",
-        "advantage_a": 63,
-        "advantage_b": 37,
-        "predictability": 42,
+        "advantage_a": 60,
+        "advantage_b": 40,
+        "predictability": 39,
         "factors": [
           {
             "name": "Recent Form",
@@ -1350,11 +1350,11 @@
           {
             "name": "BKFC Record",
             "value_a": "5-1",
-            "value_b": "1-1",
+            "value_b": "3-2",
             "edge_slug": "nathan-rivera",
-            "edge_strength": 0.625,
+            "edge_strength": 0.446,
             "weight": 0.11,
-            "display": "75% vs 50% win rate"
+            "display": "75% vs 57% win rate"
           },
           {
             "name": "KO Rate",
@@ -1403,24 +1403,24 @@
           },
           {
             "name": "Opponent Quality",
-            "value_a": "25%",
+            "value_a": "30%",
             "value_b": "—",
             "edge_slug": "brandon-meneses",
-            "edge_strength": 0.5,
+            "edge_strength": 0.4,
             "weight": 0.04,
             "display": "Meneses tougher schedule"
           },
           {
             "name": "BKFC Experience",
             "value_a": "6 fights",
-            "value_b": "2 fights",
-            "edge_slug": "nathan-rivera",
-            "edge_strength": 0.5,
+            "value_b": "5 fights",
+            "edge_slug": null,
+            "edge_strength": 0.125,
             "weight": 0.03,
-            "display": "+4 fights Rivera"
+            "display": "Even"
           }
         ],
-        "summary": "Model leans Rivera 63/37. Edges on recent form, bkfc record, age, reach.",
+        "summary": "Model leans Rivera 60/40. Edges on recent form, bkfc record, age, reach.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -1743,14 +1743,14 @@
       "fighter_a_slug": "famez",
       "fighter_b_slug": "josh-marer",
       "prediction": {
-        "prob_a": 0.4285,
-        "prob_b": 0.5715,
-        "raw_score": -0.1107,
+        "prob_a": 0.4245,
+        "prob_b": 0.5755,
+        "raw_score": -0.117,
         "favorite_slug": "josh-marer",
         "confidence": "Low",
-        "advantage_a": 43,
-        "advantage_b": 57,
-        "predictability": 34,
+        "advantage_a": 42,
+        "advantage_b": 58,
+        "predictability": 35,
         "factors": [
           {
             "name": "Recent Form",
@@ -1799,10 +1799,10 @@
           },
           {
             "name": "Opponent Quality",
-            "value_a": "31%",
+            "value_a": "29%",
             "value_b": "—",
             "edge_slug": "josh-marer",
-            "edge_strength": 0.371,
+            "edge_strength": 0.425,
             "weight": 0.04,
             "display": "Marer tougher schedule"
           },
@@ -1816,7 +1816,7 @@
             "display": "+5 fights Famez"
           }
         ],
-        "summary": "Model leans Marer 57/43. Edges on recent form, activity, opponent quality.",
+        "summary": "Model leans Marer 58/42. Edges on recent form, activity, opponent quality.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -1893,7 +1893,7 @@
           {
             "name": "Activity",
             "value_a": "—",
-            "value_b": "8d ago",
+            "value_b": "9d ago",
             "edge_slug": "amos-collins",
             "edge_strength": 1,
             "weight": 0.05,
