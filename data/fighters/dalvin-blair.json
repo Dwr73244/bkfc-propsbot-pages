@@ -4,7 +4,7 @@
   "nickname": "HIPPY DISCIPLE",
   "division": "Welterweight",
   "bkfc_record": {
-    "wins": 2,
+    "wins": 3,
     "losses": 1,
     "draws": 0,
     "kos": 1
@@ -39,6 +39,19 @@
       "opponent": "paris-boyd",
       "opponent_slug": "paris-boyd",
       "result": "W"
+    },
+    {
+      "event": "BKFC 95",
+      "event_slug": "bkfc-95-newark",
+      "date": "2026-10-17T00:00:00.000Z",
+      "method": "KO",
+      "round": 1,
+      "time": "01:22",
+      "opponent": "Parris Boyd",
+      "opponent_slug": "parris-boyd",
+      "result": "W",
+      "source": "bkfc.com",
+      "source_url": "https://www.bkfc.com/fighters/dalvin-blair"
     },
     {
       "event": "BKFC 86",
@@ -85,5 +98,5 @@
   "last_updated": "2026-07-31",
   "elo": 1543,
   "elo_peak": 1543,
-  "history_last_verified": "2026-08-26T08:48:04.429Z"
+  "history_last_verified": "2026-11-30T08:12:32.397Z"
 }
