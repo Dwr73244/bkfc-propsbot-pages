@@ -6,7 +6,7 @@
   "division": "Middleweight",
   "bkfc_record": {
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "draws": 0,
     "kos": null
   },
@@ -72,7 +72,7 @@
     "https://www.bkfc.com/fighters/diego-romo"
   ],
   "last_updated": "2026-04-17",
-  "history_last_verified": "2026-11-07T14:47:51.602Z",
+  "history_last_verified": "2026-12-01T08:20:32.496Z",
   "elo": 1478,
   "elo_peak": 1500
 }

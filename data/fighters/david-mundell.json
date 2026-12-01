@@ -85,8 +85,8 @@
       "method": "TKO",
       "round": 2,
       "time": "01:23",
-      "opponent": "Douglas (Harry) Coltrane",
-      "opponent_slug": "douglas-harry-coltrane",
+      "opponent": "Douglas Coltrane",
+      "opponent_slug": "douglas-coltrane",
       "result": "W",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/david-mundell"
@@ -96,7 +96,7 @@
     "https://www.bkfc.com/fighters/david-mundell"
   ],
   "last_updated": "2026-04-17",
-  "history_last_verified": "2026-10-09T15:06:35.707Z",
+  "history_last_verified": "2026-12-01T08:20:28.627Z",
   "elo": 1458,
   "elo_peak": 1500
 }
