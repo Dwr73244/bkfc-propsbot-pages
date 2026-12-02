@@ -1,6 +1,6 @@
 {
   "event_slug": "bkfc-99-sheffield-bonner-vs-franco",
-  "generated_at": "2026-12-01T11:15:23.220Z",
+  "generated_at": "2026-12-02T06:44:50.599Z",
   "model_version": "0.1.0",
   "model_description": "Transparent factor-based scoring. Weights: BKFC record 18%, recent form 14%, KO rate 13%, age 12%, reach 10%, MMA background 8%, style matchup 8%, activity 7%, cut susceptibility 6%, strength of schedule 5%, experience 5%, height 4%. Combined via normalized weighted sum → logistic. Pseudo-bayesian record smoothing. Activity + cut susceptibility + strength-of-schedule derived from event history. Style matchup uses manually curated style_tags. Outputs: advantage_a/b (0-100 per fighter, sums to 100) and predictability (0-100 aggregate trust metric).",
   "bouts": [
@@ -9,9 +9,9 @@
       "fighter_a_slug": "ben-bonner",
       "fighter_b_slug": "rico-franco",
       "prediction": {
-        "prob_a": 0.4072,
-        "prob_b": 0.5928,
-        "raw_score": -0.1444,
+        "prob_a": 0.4084,
+        "prob_b": 0.5916,
+        "raw_score": -0.1426,
         "favorite_slug": "rico-franco",
         "confidence": "Low",
         "advantage_a": 41,
@@ -156,13 +156,13 @@
       "fighter_a_slug": "jimmy-sweeney",
       "fighter_b_slug": "james-lilley",
       "prediction": {
-        "prob_a": 0.6041,
-        "prob_b": 0.3959,
-        "raw_score": 0.1626,
+        "prob_a": 0.608,
+        "prob_b": 0.392,
+        "raw_score": 0.1688,
         "favorite_slug": "jimmy-sweeney",
         "confidence": "High",
-        "advantage_a": 60,
-        "advantage_b": 40,
+        "advantage_a": 61,
+        "advantage_b": 39,
         "predictability": 66,
         "factors": [
           {
@@ -265,7 +265,7 @@
             "display": "-1\" Lilley"
           }
         ],
-        "summary": "Model leans Sweeney 60/40. Edges on recent form, bkfc record, activity, bkfc experience.",
+        "summary": "Model leans Sweeney 61/39. Edges on recent form, bkfc record, activity, bkfc experience.",
         "market_adjusted": false
       },
       "prop_markets": [

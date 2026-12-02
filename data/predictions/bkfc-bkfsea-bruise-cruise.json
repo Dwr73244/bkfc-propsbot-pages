@@ -1,6 +1,6 @@
 {
   "event_slug": "bkfc-bkfsea-bruise-cruise",
-  "generated_at": "2026-12-01T11:15:23.227Z",
+  "generated_at": "2026-12-02T06:44:50.606Z",
   "model_version": "0.1.0",
   "model_description": "Transparent factor-based scoring. Weights: BKFC record 18%, recent form 14%, KO rate 13%, age 12%, reach 10%, MMA background 8%, style matchup 8%, activity 7%, cut susceptibility 6%, strength of schedule 5%, experience 5%, height 4%. Combined via normalized weighted sum → logistic. Pseudo-bayesian record smoothing. Activity + cut susceptibility + strength-of-schedule derived from event history. Style matchup uses manually curated style_tags. Outputs: advantage_a/b (0-100 per fighter, sums to 100) and predictability (0-100 aggregate trust metric).",
   "bouts": [
@@ -9,9 +9,9 @@
       "fighter_a_slug": "joey-gambino",
       "fighter_b_slug": "tba",
       "prediction": {
-        "prob_a": 0.8186,
-        "prob_b": 0.1814,
-        "raw_score": 0.5795,
+        "prob_a": 0.8212,
+        "prob_b": 0.1788,
+        "raw_score": 0.5863,
         "favorite_slug": "joey-gambino",
         "confidence": "Very Low",
         "advantage_a": 82,
@@ -120,14 +120,14 @@
       "fighter_a_slug": "nathan-rivera",
       "fighter_b_slug": "tba",
       "prediction": {
-        "prob_a": 0.6345,
-        "prob_b": 0.3655,
-        "raw_score": 0.2121,
+        "prob_a": 0.6433,
+        "prob_b": 0.3567,
+        "raw_score": 0.2268,
         "favorite_slug": "nathan-rivera",
         "confidence": "Low",
-        "advantage_a": 63,
-        "advantage_b": 37,
-        "predictability": 40,
+        "advantage_a": 64,
+        "advantage_b": 36,
+        "predictability": 41,
         "factors": [
           {
             "name": "Recent Form",
@@ -193,7 +193,7 @@
             "display": "+6 fights Rivera"
           }
         ],
-        "summary": "Model leans Rivera 63/37. Edges on recent form, bkfc record, bkfc experience.",
+        "summary": "Model leans Rivera 64/36. Edges on recent form, bkfc record, bkfc experience.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -240,9 +240,9 @@
       "fighter_a_slug": "julio-perez-rodriguez",
       "fighter_b_slug": "tba",
       "prediction": {
-        "prob_a": 0.6457,
-        "prob_b": 0.3543,
-        "raw_score": 0.2308,
+        "prob_a": 0.6519,
+        "prob_b": 0.3481,
+        "raw_score": 0.2412,
         "favorite_slug": "julio-perez-rodriguez",
         "confidence": "Low",
         "advantage_a": 65,
@@ -360,9 +360,9 @@
       "fighter_a_slug": "gustavo-balart",
       "fighter_b_slug": "tba",
       "prediction": {
-        "prob_a": 0.67,
-        "prob_b": 0.33,
-        "raw_score": 0.2724,
+        "prob_a": 0.6746,
+        "prob_b": 0.3254,
+        "raw_score": 0.2803,
         "favorite_slug": "gustavo-balart",
         "confidence": "Very Low",
         "advantage_a": 67,
@@ -435,9 +435,9 @@
       "fighter_a_slug": "cole-ferrell",
       "fighter_b_slug": "tba",
       "prediction": {
-        "prob_a": 0.6819,
-        "prob_b": 0.3181,
-        "raw_score": 0.2933,
+        "prob_a": 0.6806,
+        "prob_b": 0.3194,
+        "raw_score": 0.2909,
         "favorite_slug": "cole-ferrell",
         "confidence": "Very Low",
         "advantage_a": 68,
@@ -510,13 +510,13 @@
       "fighter_a_slug": "justyn-martinez",
       "fighter_b_slug": "tba",
       "prediction": {
-        "prob_a": 0.735,
-        "prob_b": 0.265,
-        "raw_score": 0.3924,
+        "prob_a": 0.7332,
+        "prob_b": 0.2668,
+        "raw_score": 0.3889,
         "favorite_slug": "justyn-martinez",
         "confidence": "Low",
-        "advantage_a": 74,
-        "advantage_b": 26,
+        "advantage_a": 73,
+        "advantage_b": 27,
         "predictability": 46,
         "factors": [
           {
@@ -583,7 +583,7 @@
             "display": "+8 fights Martinez"
           }
         ],
-        "summary": "Model leans Martinez 74/26. Edges on recent form, ko rate, bkfc experience.",
+        "summary": "Model leans Martinez 73/27. Edges on recent form, ko rate, bkfc experience.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -630,9 +630,9 @@
       "fighter_a_slug": "kai-stewart",
       "fighter_b_slug": "bryan-duran",
       "prediction": {
-        "prob_a": 0.5816,
-        "prob_b": 0.4184,
-        "raw_score": 0.1266,
+        "prob_a": 0.5813,
+        "prob_b": 0.4187,
+        "raw_score": 0.1262,
         "favorite_slug": "kai-stewart",
         "confidence": "Low",
         "advantage_a": 58,
@@ -777,13 +777,13 @@
       "fighter_a_slug": "george-thorpe",
       "fighter_b_slug": "josh-kuhne",
       "prediction": {
-        "prob_a": 0.5364,
-        "prob_b": 0.4636,
-        "raw_score": 0.056,
+        "prob_a": 0.5332,
+        "prob_b": 0.4668,
+        "raw_score": 0.0512,
         "favorite_slug": "george-thorpe",
         "confidence": "Low",
-        "advantage_a": 54,
-        "advantage_b": 46,
+        "advantage_a": 53,
+        "advantage_b": 47,
         "predictability": 37,
         "factors": [
           {
@@ -877,7 +877,7 @@
             "display": "+4\" Thorpe"
           }
         ],
-        "summary": "Model leans Thorpe 54/46. Edges on ko rate, reach, height.",
+        "summary": "Model leans Thorpe 53/47. Edges on ko rate, reach, height.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -924,14 +924,14 @@
       "fighter_a_slug": "julio-perez-rodriguez",
       "fighter_b_slug": "gabriel-mota",
       "prediction": {
-        "prob_a": 0.6631,
-        "prob_b": 0.3369,
-        "raw_score": 0.2604,
+        "prob_a": 0.6692,
+        "prob_b": 0.3308,
+        "raw_score": 0.271,
         "favorite_slug": "julio-perez-rodriguez",
         "confidence": "Low",
-        "advantage_a": 66,
-        "advantage_b": 34,
-        "predictability": 46,
+        "advantage_a": 67,
+        "advantage_b": 33,
+        "predictability": 47,
         "factors": [
           {
             "name": "ELO Rating",
@@ -1024,7 +1024,7 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Rodriguez 66/34. Edges on elo rating, recent form, bkfc record, age.",
+        "summary": "Model leans Rodriguez 67/33. Edges on elo rating, recent form, bkfc record, age.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -1071,13 +1071,13 @@
       "fighter_a_slug": "joey-gambino",
       "fighter_b_slug": "matt-denning",
       "prediction": {
-        "prob_a": 0.3805,
-        "prob_b": 0.6195,
-        "raw_score": -0.1875,
+        "prob_a": 0.3854,
+        "prob_b": 0.6146,
+        "raw_score": -0.1795,
         "favorite_slug": "matt-denning",
         "confidence": "Low",
-        "advantage_a": 38,
-        "advantage_b": 62,
+        "advantage_a": 39,
+        "advantage_b": 61,
         "predictability": 37,
         "factors": [
           {
@@ -1153,7 +1153,7 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Denning 62/38. Edges on ko rate.",
+        "summary": "Model leans Denning 61/39. Edges on ko rate.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -1200,13 +1200,13 @@
       "fighter_a_slug": "stephen-townsel",
       "fighter_b_slug": "brady-meister",
       "prediction": {
-        "prob_a": 0.6148,
-        "prob_b": 0.3852,
-        "raw_score": 0.1799,
+        "prob_a": 0.617,
+        "prob_b": 0.383,
+        "raw_score": 0.1835,
         "favorite_slug": "stephen-townsel",
         "confidence": "Low",
-        "advantage_a": 61,
-        "advantage_b": 39,
+        "advantage_a": 62,
+        "advantage_b": 38,
         "predictability": 35,
         "factors": [
           {
@@ -1282,7 +1282,7 @@
             "display": "+4 fights Meister"
           }
         ],
-        "summary": "Model leans Townsel 61/39. Edges on recent form, ko rate.",
+        "summary": "Model leans Townsel 62/38. Edges on recent form, ko rate.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -1329,14 +1329,14 @@
       "fighter_a_slug": "nathan-rivera",
       "fighter_b_slug": "brandon-meneses",
       "prediction": {
-        "prob_a": 0.5996,
-        "prob_b": 0.4004,
-        "raw_score": 0.1553,
+        "prob_a": 0.6071,
+        "prob_b": 0.3929,
+        "raw_score": 0.1674,
         "favorite_slug": "nathan-rivera",
         "confidence": "Low",
-        "advantage_a": 60,
-        "advantage_b": 40,
-        "predictability": 39,
+        "advantage_a": 61,
+        "advantage_b": 39,
+        "predictability": 40,
         "factors": [
           {
             "name": "Recent Form",
@@ -1420,7 +1420,7 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Rivera 60/40. Edges on recent form, bkfc record, age, reach.",
+        "summary": "Model leans Rivera 61/39. Edges on recent form, bkfc record, age, reach.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -1467,9 +1467,9 @@
       "fighter_a_slug": "gustavo-balart",
       "fighter_b_slug": "justyn-martinez",
       "prediction": {
-        "prob_a": 0.2809,
-        "prob_b": 0.7191,
-        "raw_score": -0.3616,
+        "prob_a": 0.2846,
+        "prob_b": 0.7154,
+        "raw_score": -0.3546,
         "favorite_slug": "justyn-martinez",
         "confidence": "Low",
         "advantage_a": 28,
@@ -1596,13 +1596,13 @@
       "fighter_a_slug": "ramiro-figueroa",
       "fighter_b_slug": "mick-whitehead",
       "prediction": {
-        "prob_a": 0.6609,
-        "prob_b": 0.3391,
-        "raw_score": 0.2567,
+        "prob_a": 0.6676,
+        "prob_b": 0.3324,
+        "raw_score": 0.2682,
         "favorite_slug": "ramiro-figueroa",
         "confidence": "Low",
-        "advantage_a": 66,
-        "advantage_b": 34,
+        "advantage_a": 67,
+        "advantage_b": 33,
         "predictability": 47,
         "factors": [
           {
@@ -1696,7 +1696,7 @@
             "display": "+2\" Figueroa"
           }
         ],
-        "summary": "Model leans Figueroa 66/34. Edges on recent form, bkfc record, reach, bkfc experience.",
+        "summary": "Model leans Figueroa 67/33. Edges on recent form, bkfc record, reach, bkfc experience.",
         "market_adjusted": false
       },
       "prop_markets": [
@@ -1743,9 +1743,9 @@
       "fighter_a_slug": "famez",
       "fighter_b_slug": "josh-marer",
       "prediction": {
-        "prob_a": 0.4245,
-        "prob_b": 0.5755,
-        "raw_score": -0.117,
+        "prob_a": 0.4202,
+        "prob_b": 0.5798,
+        "raw_score": -0.1239,
         "favorite_slug": "josh-marer",
         "confidence": "Low",
         "advantage_a": 42,
@@ -1863,14 +1863,14 @@
       "fighter_a_slug": "cole-ferrell",
       "fighter_b_slug": "amos-collins",
       "prediction": {
-        "prob_a": 0.6124,
-        "prob_b": 0.3876,
-        "raw_score": 0.176,
+        "prob_a": 0.6258,
+        "prob_b": 0.3742,
+        "raw_score": 0.1978,
         "favorite_slug": "cole-ferrell",
         "confidence": "Low",
-        "advantage_a": 61,
-        "advantage_b": 39,
-        "predictability": 40,
+        "advantage_a": 63,
+        "advantage_b": 37,
+        "predictability": 41,
         "factors": [
           {
             "name": "Recent Form",
@@ -1893,7 +1893,7 @@
           {
             "name": "Activity",
             "value_a": "—",
-            "value_b": "11d ago",
+            "value_b": "12d ago",
             "edge_slug": "amos-collins",
             "edge_strength": 1,
             "weight": 0.05,
@@ -1927,7 +1927,7 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Ferrell 61/39. Edges on recent form, bkfc record.",
+        "summary": "Model leans Ferrell 63/37. Edges on recent form, bkfc record.",
         "market_adjusted": false
       },
       "prop_markets": [
