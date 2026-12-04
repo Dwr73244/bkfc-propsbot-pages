@@ -2,7 +2,98 @@
   "event_slug": "bkfc-fight-night-hershey",
   "event_date": "2026-12-04",
   "source": "bestfightodds",
-  "source_url": "https://www.bestfightodds.com/events/bare-knuckle-fc-4471",
-  "fetched_at": "2026-11-20T01:09:29.968Z",
-  "bouts": []
+  "source_url": "https://www.bestfightodds.com/events/bare-knuckle-fc-4489",
+  "fetched_at": "2026-12-03T18:17:26.761Z",
+  "bouts": [
+    {
+      "fighter_a_slug": "dustin-pague",
+      "fighter_b_slug": "mike-richman",
+      "moneyline_a": -235,
+      "moneyline_b": 163,
+      "implied_prob_a": 0.701,
+      "implied_prob_b": 0.38,
+      "vig": 0.082,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "matt-semelsberger",
+      "fighter_b_slug": "michael-manno",
+      "moneyline_a": -305,
+      "moneyline_b": 205,
+      "implied_prob_a": 0.753,
+      "implied_prob_b": 0.328,
+      "vig": 0.081,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "pat-carroll",
+      "fighter_b_slug": "nelson-best",
+      "moneyline_a": -225,
+      "moneyline_b": 155,
+      "implied_prob_a": 0.692,
+      "implied_prob_b": 0.392,
+      "vig": 0.084,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "elijah-harris",
+      "fighter_b_slug": "stevo-morris",
+      "moneyline_a": 138,
+      "moneyline_b": -195,
+      "implied_prob_a": 0.42,
+      "implied_prob_b": 0.661,
+      "vig": 0.081,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "jay-haas",
+      "fighter_b_slug": "eduardo-peralta",
+      "moneyline_a": -118,
+      "moneyline_b": -118,
+      "implied_prob_a": 0.541,
+      "implied_prob_b": 0.541,
+      "vig": 0.083,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "sam-alvey",
+      "fighter_b_slug": "jonathan-miller",
+      "moneyline_a": -420,
+      "moneyline_b": 270,
+      "implied_prob_a": 0.808,
+      "implied_prob_b": 0.27,
+      "vig": 0.078,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "benjamin-moser",
+      "fighter_b_slug": "julian-valencia",
+      "moneyline_a": -225,
+      "moneyline_b": 155,
+      "implied_prob_a": 0.692,
+      "implied_prob_b": 0.392,
+      "vig": 0.084,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "hunter-starner",
+      "fighter_b_slug": "blaine-shutt",
+      "moneyline_a": -162,
+      "moneyline_b": 117,
+      "implied_prob_a": 0.618,
+      "implied_prob_b": 0.461,
+      "vig": 0.079,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "lex-ludlow",
+      "fighter_b_slug": "mike-liberto",
+      "moneyline_a": -275,
+      "moneyline_b": 188,
+      "implied_prob_a": 0.733,
+      "implied_prob_b": 0.347,
+      "vig": 0.081,
+      "book_count": 1
+    }
+  ]
 }

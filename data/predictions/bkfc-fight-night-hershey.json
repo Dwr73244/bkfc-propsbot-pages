@@ -1,6 +1,6 @@
 {
   "event_slug": "bkfc-fight-night-hershey",
-  "generated_at": "2026-12-03T11:15:14.626Z",
+  "generated_at": "2026-12-04T11:11:21.510Z",
   "model_version": "0.1.0",
   "model_description": "Transparent factor-based scoring. Weights: BKFC record 18%, recent form 14%, KO rate 13%, age 12%, reach 10%, MMA background 8%, style matchup 8%, activity 7%, cut susceptibility 6%, strength of schedule 5%, experience 5%, height 4%. Combined via normalized weighted sum → logistic. Pseudo-bayesian record smoothing. Activity + cut susceptibility + strength-of-schedule derived from event history. Style matchup uses manually curated style_tags. Outputs: advantage_a/b (0-100 per fighter, sums to 100) and predictability (0-100 aggregate trust metric).",
   "bouts": [
@@ -9,14 +9,14 @@
       "fighter_a_slug": "dustin-pague",
       "fighter_b_slug": "mike-richman",
       "prediction": {
-        "prob_a": 0.5367,
-        "prob_b": 0.4633,
+        "prob_a": 0.587,
+        "prob_b": 0.413,
         "raw_score": 0.0565,
         "favorite_slug": "dustin-pague",
         "confidence": "Low",
-        "advantage_a": 54,
-        "advantage_b": 46,
-        "predictability": 34,
+        "advantage_a": 59,
+        "advantage_b": 41,
+        "predictability": 37,
         "factors": [
           {
             "name": "ELO Rating",
@@ -100,8 +100,8 @@
             "display": "+4 fights Richman"
           }
         ],
-        "summary": "Model leans Pague 54/46. Edges on recent form, ko rate.",
-        "market_adjusted": false
+        "summary": "Model leans Pague 59/41. Edges on recent form, ko rate.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -140,21 +140,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5869747263618404,
+        "model_prob_b": 0.41302527363815955,
+        "market_fair_prob_a": 0.6484736355226642,
+        "market_fair_prob_b": 0.3515263644773358,
+        "edge_pct_a": -0.06149890916082379,
+        "edge_pct_b": 0.061498909160823734,
+        "edge_slug": "mike-richman",
+        "edge_pct": 0.06149890916082379
+      }
     },
     {
       "order": 2,
       "fighter_a_slug": "matt-semelsberger",
       "fighter_b_slug": "michael-manno",
       "prediction": {
-        "prob_a": 0.4849,
-        "prob_b": 0.5151,
+        "prob_a": 0.5802,
+        "prob_b": 0.4198,
         "raw_score": -0.0232,
-        "favorite_slug": "michael-manno",
+        "favorite_slug": "matt-semelsberger",
         "confidence": "Very Low",
-        "advantage_a": 48,
-        "advantage_b": 52,
-        "predictability": 18,
+        "advantage_a": 58,
+        "advantage_b": 42,
+        "predictability": 22,
         "factors": [
           {
             "name": "Recent Form",
@@ -220,8 +229,8 @@
             "display": "+4 fights Manno"
           }
         ],
-        "summary": "Model leans Manno 52/48. Edges on ko rate, bkfc experience.",
-        "market_adjusted": false
+        "summary": "Model leans Semelsberger 58/42. Edges on activity, opponent quality.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -260,21 +269,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5801549501604438,
+        "model_prob_b": 0.4198450498395562,
+        "market_fair_prob_a": 0.696577243293247,
+        "market_fair_prob_b": 0.303422756706753,
+        "edge_pct_a": -0.11642229313280317,
+        "edge_pct_b": 0.11642229313280317,
+        "edge_slug": "michael-manno",
+        "edge_pct": 0.11642229313280317
+      }
     },
     {
       "order": 3,
       "fighter_a_slug": "pat-carroll",
       "fighter_b_slug": "nelson-best",
       "prediction": {
-        "prob_a": 0.6688,
-        "prob_b": 0.3312,
+        "prob_a": 0.6551,
+        "prob_b": 0.3449,
         "raw_score": 0.2703,
         "favorite_slug": "pat-carroll",
         "confidence": "Very Low",
-        "advantage_a": 67,
-        "advantage_b": 33,
-        "predictability": 33,
+        "advantage_a": 66,
+        "advantage_b": 34,
+        "predictability": 32,
         "factors": [
           {
             "name": "Recent Form",
@@ -340,8 +358,8 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Carroll 67/33. Edges on recent form, bkfc record, ko rate.",
-        "market_adjusted": false
+        "summary": "Model leans Carroll 66/34. Edges on recent form, bkfc record, ko rate.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -380,21 +398,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.6551098607142611,
+        "model_prob_b": 0.34489013928573886,
+        "market_fair_prob_a": 0.6383763837638375,
+        "market_fair_prob_b": 0.36162361623616235,
+        "edge_pct_a": 0.016733476950423598,
+        "edge_pct_b": -0.016733476950423487,
+        "edge_slug": "pat-carroll",
+        "edge_pct": 0.016733476950423598
+      }
     },
     {
       "order": 4,
       "fighter_a_slug": "elijah-harris",
       "fighter_b_slug": "stevo-morris",
       "prediction": {
-        "prob_a": 0.6543,
-        "prob_b": 0.3457,
+        "prob_a": 0.5347,
+        "prob_b": 0.4653,
         "raw_score": 0.2454,
         "favorite_slug": "elijah-harris",
         "confidence": "Low",
-        "advantage_a": 65,
-        "advantage_b": 35,
-        "predictability": 49,
+        "advantage_a": 53,
+        "advantage_b": 47,
+        "predictability": 42,
         "factors": [
           {
             "name": "ELO Rating",
@@ -478,8 +505,8 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Harris 65/35. Edges on recent form, ko rate, activity.",
-        "market_adjusted": false
+        "summary": "Model leans Harris 53/47. Edges on recent form, ko rate, activity.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -518,21 +545,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.534724921803817,
+        "model_prob_b": 0.46527507819618297,
+        "market_fair_prob_a": 0.3885291396854764,
+        "market_fair_prob_b": 0.6114708603145237,
+        "edge_pct_a": 0.1461957821183406,
+        "edge_pct_b": -0.14619578211834072,
+        "edge_slug": "elijah-harris",
+        "edge_pct": 0.1461957821183406
+      }
     },
     {
       "order": 5,
       "fighter_a_slug": "jay-haas",
       "fighter_b_slug": "eduardo-peralta",
       "prediction": {
-        "prob_a": 0.3701,
-        "prob_b": 0.6299,
+        "prob_a": 0.4286,
+        "prob_b": 0.5714,
         "raw_score": -0.2045,
         "favorite_slug": "eduardo-peralta",
         "confidence": "Low",
-        "advantage_a": 37,
-        "advantage_b": 63,
-        "predictability": 48,
+        "advantage_a": 43,
+        "advantage_b": 57,
+        "predictability": 44,
         "factors": [
           {
             "name": "BKFC Record",
@@ -553,8 +589,8 @@
             "display": "+5 fights Peralta"
           }
         ],
-        "summary": "Model leans Peralta 63/37. Edges on bkfc experience.",
-        "market_adjusted": false
+        "summary": "Model leans Peralta 57/43. Edges on bkfc experience.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -593,7 +629,16 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.42856697521385295,
+        "model_prob_b": 0.571433024786147,
+        "market_fair_prob_a": 0.5,
+        "market_fair_prob_b": 0.5,
+        "edge_pct_a": -0.07143302478614705,
+        "edge_pct_b": 0.07143302478614699,
+        "edge_slug": "eduardo-peralta",
+        "edge_pct": 0.07143302478614705
+      }
     },
     {
       "order": 6,
@@ -711,14 +756,14 @@
       "fighter_a_slug": "sam-alvey",
       "fighter_b_slug": "jonathan-miller",
       "prediction": {
-        "prob_a": 0.4234,
-        "prob_b": 0.5766,
+        "prob_a": 0.5701,
+        "prob_b": 0.4299,
         "raw_score": -0.1188,
-        "favorite_slug": "jonathan-miller",
+        "favorite_slug": "sam-alvey",
         "confidence": "Very Low",
-        "advantage_a": 42,
-        "advantage_b": 58,
-        "predictability": 24,
+        "advantage_a": 57,
+        "advantage_b": 43,
+        "predictability": 20,
         "factors": [
           {
             "name": "Recent Form",
@@ -784,8 +829,8 @@
             "display": "+4 fights Miller"
           }
         ],
-        "summary": "Model leans Miller 58/42. Edges on recent form, ko rate, bkfc experience.",
-        "market_adjusted": false
+        "summary": "Model leans Alvey 57/43. Edges on activity, opponent quality.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -824,21 +869,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5701465869017629,
+        "model_prob_b": 0.4298534130982371,
+        "market_fair_prob_a": 0.7495361781076066,
+        "market_fair_prob_b": 0.2504638218923933,
+        "edge_pct_a": -0.17938959120584375,
+        "edge_pct_b": 0.1793895912058438,
+        "edge_slug": "jonathan-miller",
+        "edge_pct": 0.17938959120584375
+      }
     },
     {
       "order": 8,
       "fighter_a_slug": "benjamin-moser",
       "fighter_b_slug": "julian-valencia",
       "prediction": {
-        "prob_a": 0.749,
-        "prob_b": 0.251,
+        "prob_a": 0.6992,
+        "prob_b": 0.3008,
         "raw_score": 0.4205,
         "favorite_slug": "benjamin-moser",
         "confidence": "Very Low",
-        "advantage_a": 75,
-        "advantage_b": 25,
-        "predictability": 42,
+        "advantage_a": 70,
+        "advantage_b": 30,
+        "predictability": 39,
         "factors": [
           {
             "name": "BKFC Record",
@@ -859,8 +913,8 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Moser 75/25. Edges on bkfc record.",
-        "market_adjusted": false
+        "summary": "Model leans Moser 70/30. Edges on bkfc record.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -899,21 +953,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.6992213903787894,
+        "model_prob_b": 0.3007786096212106,
+        "market_fair_prob_a": 0.6383763837638375,
+        "market_fair_prob_b": 0.36162361623616235,
+        "edge_pct_a": 0.060845006614951846,
+        "edge_pct_b": -0.060845006614951735,
+        "edge_slug": "benjamin-moser",
+        "edge_pct": 0.060845006614951846
+      }
     },
     {
       "order": 9,
       "fighter_a_slug": "hunter-starner",
       "fighter_b_slug": "blaine-shutt",
       "prediction": {
-        "prob_a": 0.5,
-        "prob_b": 0.5,
+        "prob_a": 0.5327,
+        "prob_b": 0.4673,
         "raw_score": 0,
-        "favorite_slug": "blaine-shutt",
+        "favorite_slug": "hunter-starner",
         "confidence": "Very Low",
-        "advantage_a": 50,
-        "advantage_b": 50,
-        "predictability": 18,
+        "advantage_a": 53,
+        "advantage_b": 47,
+        "predictability": 19,
         "factors": [
           {
             "name": "BKFC Record",
@@ -935,7 +998,7 @@
           }
         ],
         "summary": "Insufficient data to separate these fighters — model defaults to ~50/50.",
-        "market_adjusted": false
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -974,21 +1037,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5327386468952735,
+        "model_prob_b": 0.4672613531047265,
+        "market_fair_prob_a": 0.5727525486561631,
+        "market_fair_prob_b": 0.4272474513438369,
+        "edge_pct_a": -0.04001390176088959,
+        "edge_pct_b": 0.04001390176088959,
+        "edge_slug": "blaine-shutt",
+        "edge_pct": 0.04001390176088959
+      }
     },
     {
       "order": 10,
       "fighter_a_slug": "lex-ludlow",
       "fighter_b_slug": "mike-liberto",
       "prediction": {
-        "prob_a": 0.4386,
-        "prob_b": 0.5614,
+        "prob_a": 0.5466,
+        "prob_b": 0.4534,
         "raw_score": -0.095,
-        "favorite_slug": "mike-liberto",
+        "favorite_slug": "lex-ludlow",
         "confidence": "Low",
-        "advantage_a": 44,
-        "advantage_b": 56,
-        "predictability": 34,
+        "advantage_a": 55,
+        "advantage_b": 45,
+        "predictability": 33,
         "factors": [
           {
             "name": "ELO Rating",
@@ -1019,8 +1091,8 @@
           },
           {
             "name": "Activity",
-            "value_a": "55d ago",
-            "value_b": "55d ago",
+            "value_a": "56d ago",
+            "value_b": "56d ago",
             "edge_slug": null,
             "edge_strength": 0,
             "weight": 0.05,
@@ -1054,8 +1126,8 @@
             "display": "+4 fights Ludlow"
           }
         ],
-        "summary": "Model leans Liberto 56/44. Edges on recent form.",
-        "market_adjusted": false
+        "summary": "Model leans Ludlow 55/45. Edges on bkfc experience.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -1094,7 +1166,16 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5466247634751475,
+        "model_prob_b": 0.45337523652485245,
+        "market_fair_prob_a": 0.6787037037037037,
+        "market_fair_prob_b": 0.32129629629629625,
+        "edge_pct_a": -0.13207894022855615,
+        "edge_pct_b": 0.1320789402285562,
+        "edge_slug": "mike-liberto",
+        "edge_pct": 0.13207894022855615
+      }
     },
     {
       "order": 11,
@@ -1214,7 +1295,7 @@
           },
           {
             "name": "Activity",
-            "value_a": "55d ago",
+            "value_a": "56d ago",
             "value_b": "—",
             "edge_slug": "brian-newman",
             "edge_strength": 1,
