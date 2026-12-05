@@ -3,7 +3,7 @@
   "event_date": "2026-12-04",
   "source": "bestfightodds",
   "source_url": "https://www.bestfightodds.com/events/bare-knuckle-fc-4489",
-  "fetched_at": "2026-12-03T18:17:26.761Z",
+  "fetched_at": "2026-12-04T18:14:47.037Z",
   "bouts": [
     {
       "fighter_a_slug": "dustin-pague",
@@ -56,6 +56,16 @@
       "book_count": 1
     },
     {
+      "fighter_a_slug": "colin-reeser",
+      "fighter_b_slug": "fabricio-berrun",
+      "moneyline_a": -345,
+      "moneyline_b": 230,
+      "implied_prob_a": 0.775,
+      "implied_prob_b": 0.303,
+      "vig": 0.078,
+      "book_count": 1
+    },
+    {
       "fighter_a_slug": "sam-alvey",
       "fighter_b_slug": "jonathan-miller",
       "moneyline_a": -420,
@@ -93,6 +103,26 @@
       "implied_prob_a": 0.733,
       "implied_prob_b": 0.347,
       "vig": 0.081,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "zach-pannell",
+      "fighter_b_slug": "zachary-shingara",
+      "moneyline_a": 110,
+      "moneyline_b": -152,
+      "implied_prob_a": 0.476,
+      "implied_prob_b": 0.603,
+      "vig": 0.079,
+      "book_count": 1
+    },
+    {
+      "fighter_a_slug": "brian-newman",
+      "fighter_b_slug": "dale-reed",
+      "moneyline_a": -200,
+      "moneyline_b": 143,
+      "implied_prob_a": 0.667,
+      "implied_prob_b": 0.412,
+      "vig": 0.078,
       "book_count": 1
     }
   ]

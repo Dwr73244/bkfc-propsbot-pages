@@ -30,6 +30,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "TKO",
+      "round": 1,
+      "time": "0:25",
+      "opponent": "stevo-morris",
+      "opponent_slug": "stevo-morris",
+      "result": "L"
+    },
+    {
       "event": "bkfc-92",
       "event_slug": "bkfc-92",
       "date": "2026-08-29T00:00:00.000Z",
@@ -78,17 +89,6 @@
       "result": "W",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/elijah-harris"
-    },
-    {
-      "event": "BKFC Fight Night Philly: Pague vs. Angelcor",
-      "event_slug": "bkfc-fight-night-philly-2025-03-21",
-      "date": "2025-03-21T20:00:00.000Z",
-      "method": "KO",
-      "round": 1,
-      "time": "0:07",
-      "opponent": "brandon-honsvick",
-      "opponent_slug": "brandon-honsvick",
-      "result": "W"
     }
   ],
   "sources": [
@@ -96,7 +96,7 @@
     "https://www.bkfc.com/fighters/elijah-harris"
   ],
   "last_updated": "2026-07-31",
-  "elo": 1499,
+  "elo": 1475,
   "elo_peak": 1522,
   "history_last_verified": "2026-09-05T11:46:05.676Z"
 }

@@ -1,6 +1,6 @@
 {
   "event_slug": "bkfc-fight-night-hershey",
-  "generated_at": "2026-12-04T11:11:21.510Z",
+  "generated_at": "2026-12-04T23:36:21.317Z",
   "model_version": "0.1.0",
   "model_description": "Transparent factor-based scoring. Weights: BKFC record 18%, recent form 14%, KO rate 13%, age 12%, reach 10%, MMA background 8%, style matchup 8%, activity 7%, cut susceptibility 6%, strength of schedule 5%, experience 5%, height 4%. Combined via normalized weighted sum → logistic. Pseudo-bayesian record smoothing. Activity + cut susceptibility + strength-of-schedule derived from event history. Style matchup uses manually curated style_tags. Outputs: advantage_a/b (0-100 per fighter, sums to 100) and predictability (0-100 aggregate trust metric).",
   "bouts": [
@@ -645,14 +645,14 @@
       "fighter_a_slug": "colin-reeser",
       "fighter_b_slug": "fabricio-berrun",
       "prediction": {
-        "prob_a": 0.3849,
-        "prob_b": 0.6151,
+        "prob_a": 0.5352,
+        "prob_b": 0.4648,
         "raw_score": -0.1803,
-        "favorite_slug": "fabricio-berrun",
+        "favorite_slug": "colin-reeser",
         "confidence": "Very Low",
-        "advantage_a": 38,
-        "advantage_b": 62,
-        "predictability": 28,
+        "advantage_a": 54,
+        "advantage_b": 46,
+        "predictability": 16,
         "factors": [
           {
             "name": "Recent Form",
@@ -709,8 +709,8 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Berrun 62/38. Edges on recent form, bkfc record.",
-        "market_adjusted": false
+        "summary": "Model leans Reeser 54/46. Edges on opponent quality.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -749,7 +749,16 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5352225781112995,
+        "model_prob_b": 0.4647774218887005,
+        "market_fair_prob_a": 0.7189239332096474,
+        "market_fair_prob_b": 0.28107606679035246,
+        "edge_pct_a": -0.18370135509834795,
+        "edge_pct_b": 0.18370135509834806,
+        "edge_slug": "fabricio-berrun",
+        "edge_pct": 0.18370135509834795
+      }
     },
     {
       "order": 7,
@@ -1091,8 +1100,8 @@
           },
           {
             "name": "Activity",
-            "value_a": "56d ago",
-            "value_b": "56d ago",
+            "value_a": "57d ago",
+            "value_b": "57d ago",
             "edge_slug": null,
             "edge_strength": 0,
             "weight": 0.05,
@@ -1182,14 +1191,14 @@
       "fighter_a_slug": "zach-pannell",
       "fighter_b_slug": "zachary-shingara",
       "prediction": {
-        "prob_a": 0.3845,
-        "prob_b": 0.6155,
+        "prob_a": 0.41,
+        "prob_b": 0.59,
         "raw_score": -0.1809,
         "favorite_slug": "zachary-shingara",
         "confidence": "Low",
-        "advantage_a": 38,
-        "advantage_b": 62,
-        "predictability": 37,
+        "advantage_a": 41,
+        "advantage_b": 59,
+        "predictability": 35,
         "factors": [
           {
             "name": "BKFC Record",
@@ -1210,8 +1219,8 @@
             "display": "+7 fights Pannell"
           }
         ],
-        "summary": "Model leans Shingara 62/38. Edges on bkfc record.",
-        "market_adjusted": false
+        "summary": "Model leans Shingara 59/41. Edges on bkfc record.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -1250,21 +1259,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.4100024834205128,
+        "model_prob_b": 0.5899975165794872,
+        "market_fair_prob_a": 0.4411492122335496,
+        "market_fair_prob_b": 0.5588507877664505,
+        "edge_pct_a": -0.03114672881303676,
+        "edge_pct_b": 0.031146728813036706,
+        "edge_slug": "zachary-shingara",
+        "edge_pct": 0.03114672881303676
+      }
     },
     {
       "order": 12,
       "fighter_a_slug": "brian-newman",
       "fighter_b_slug": "dale-reed",
       "prediction": {
-        "prob_a": 0.7892,
-        "prob_b": 0.2108,
+        "prob_a": 0.7122,
+        "prob_b": 0.2878,
         "raw_score": 0.5078,
         "favorite_slug": "brian-newman",
         "confidence": "Very Low",
-        "advantage_a": 79,
-        "advantage_b": 21,
-        "predictability": 41,
+        "advantage_a": 71,
+        "advantage_b": 29,
+        "predictability": 36,
         "factors": [
           {
             "name": "Recent Form",
@@ -1295,7 +1313,7 @@
           },
           {
             "name": "Activity",
-            "value_a": "56d ago",
+            "value_a": "57d ago",
             "value_b": "—",
             "edge_slug": "brian-newman",
             "edge_strength": 1,
@@ -1330,8 +1348,8 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Newman 79/21. Edges on recent form, bkfc record, ko rate, activity.",
-        "market_adjusted": false
+        "summary": "Model leans Newman 71/29. Edges on recent form, bkfc record, ko rate, activity.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -1370,7 +1388,16 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.7122469464127985,
+        "model_prob_b": 0.2877530535872015,
+        "market_fair_prob_a": 0.618164967562558,
+        "market_fair_prob_b": 0.38183503243744205,
+        "edge_pct_a": 0.0940819788502405,
+        "edge_pct_b": -0.09408197885024056,
+        "edge_slug": "brian-newman",
+        "edge_pct": 0.0940819788502405
+      }
     },
     {
       "order": 13,

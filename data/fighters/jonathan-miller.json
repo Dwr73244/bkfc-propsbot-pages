@@ -5,7 +5,7 @@
   "division": "Cruiserweight",
   "bkfc_record": {
     "wins": 2,
-    "losses": 2,
+    "losses": 3,
     "draws": 0,
     "kos": 1
   },
@@ -29,6 +29,17 @@
   },
   "bio": null,
   "last_5": [
+    {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "TKO",
+      "round": 2,
+      "time": "2:00",
+      "opponent": "sam-alvey",
+      "opponent_slug": "sam-alvey",
+      "result": "L"
+    },
     {
       "event": "BKFC - Prospects Edmonton",
       "event_slug": "bkfc-prospects-edmonton",
@@ -85,7 +96,7 @@
     "https://www.bkfc.com/fighters/jonathan-miller"
   ],
   "last_updated": "2026-07-31",
-  "elo": 1522,
+  "elo": 1499,
   "elo_peak": 1522,
-  "history_last_verified": "2026-08-05T10:40:07.507Z"
+  "history_last_verified": "2026-12-05T08:09:15.374Z"
 }

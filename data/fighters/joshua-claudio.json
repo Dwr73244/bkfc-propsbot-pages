@@ -6,7 +6,7 @@
   "division": "Featherweight",
   "bkfc_record": {
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "kos": null
   },
@@ -40,6 +40,19 @@
       "opponent": "brandon-bushaw",
       "opponent_slug": "brandon-bushaw",
       "result": "L"
+    },
+    {
+      "event": "BKFC Fight Night Myrtle Beach",
+      "event_slug": "bkfc-fight-night-myrtle-beach",
+      "date": "2026-11-20T00:00:00.000Z",
+      "method": "TKO",
+      "round": 4,
+      "time": "01:02",
+      "opponent": "Joshua Claudio",
+      "opponent_slug": "joshua-claudio",
+      "result": "W",
+      "source": "bkfc.com",
+      "source_url": "https://www.bkfc.com/fighters/joshua-claudio"
     }
   ],
   "sources": [
@@ -48,5 +61,6 @@
   "last_updated": "2026-10-22",
   "stub": true,
   "elo": 1478,
-  "elo_peak": 1500
+  "elo_peak": 1500,
+  "history_last_verified": "2026-12-05T08:09:30.935Z"
 }

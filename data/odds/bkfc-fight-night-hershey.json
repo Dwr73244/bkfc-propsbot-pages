@@ -3,7 +3,7 @@
   "event_date": "2026-12-04",
   "source": "consensus",
   "source_url": null,
-  "fetched_at": "2026-12-04T11:11:21.438Z",
+  "fetched_at": "2026-12-05T07:36:20.817Z",
   "book_count": 5,
   "books": [
     "bestfightodds",
@@ -134,6 +134,30 @@
       }
     },
     {
+      "fighter_a_slug": "colin-reeser",
+      "fighter_b_slug": "fabricio-berrun",
+      "moneyline_a": -345,
+      "moneyline_b": 230,
+      "implied_prob_a": 0.775,
+      "implied_prob_b": 0.303,
+      "vig": 0.078,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -345,
+          -345
+        ],
+        "b": [
+          230,
+          230
+        ]
+      }
+    },
+    {
       "fighter_a_slug": "sam-alvey",
       "fighter_b_slug": "jonathan-miller",
       "moneyline_a": -420,
@@ -226,6 +250,54 @@
         "b": [
           188,
           188
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "zach-pannell",
+      "fighter_b_slug": "zachary-shingara",
+      "moneyline_a": 110,
+      "moneyline_b": -152,
+      "implied_prob_a": 0.476,
+      "implied_prob_b": 0.603,
+      "vig": 0.079,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          110,
+          110
+        ],
+        "b": [
+          -152,
+          -152
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "brian-newman",
+      "fighter_b_slug": "dale-reed",
+      "moneyline_a": -200,
+      "moneyline_b": 143,
+      "implied_prob_a": 0.667,
+      "implied_prob_b": 0.412,
+      "vig": 0.078,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -200,
+          -200
+        ],
+        "b": [
+          143,
+          143
         ]
       }
     }

@@ -29,9 +29,23 @@
     "facebook": null
   },
   "bio": null,
-  "last_5": [],
+  "last_5": [
+    {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "TKO",
+      "round": 1,
+      "time": "1:46",
+      "opponent": "pat-carroll",
+      "opponent_slug": "pat-carroll",
+      "result": "L"
+    }
+  ],
   "sources": [
     "https://www.bkfc.com/fighters/nelson-best"
   ],
-  "last_updated": "2026-04-17"
+  "last_updated": "2026-04-17",
+  "elo": 1479,
+  "elo_peak": 1500
 }

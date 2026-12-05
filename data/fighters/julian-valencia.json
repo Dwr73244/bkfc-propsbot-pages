@@ -31,6 +31,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "KO",
+      "round": 1,
+      "time": "1:58",
+      "opponent": "benjamin-moser",
+      "opponent_slug": "benjamin-moser",
+      "result": "L"
+    },
+    {
       "event": "BKFC - Fight Night Nashville",
       "event_slug": "bkfc-nashville",
       "date": "2026-06-19T00:00:00.000Z",
@@ -61,5 +72,7 @@
     "https://www.bkfc.com/fighters/julian-valencia"
   ],
   "last_updated": "2026-04-17",
-  "history_last_verified": "2026-11-11T15:59:21.554Z"
+  "history_last_verified": "2026-11-11T15:59:21.554Z",
+  "elo": 1478,
+  "elo_peak": 1500
 }

@@ -30,6 +30,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "TKO",
+      "round": 1,
+      "time": "2:00",
+      "opponent": "mike-liberto",
+      "opponent_slug": "mike-liberto",
+      "result": "W"
+    },
+    {
       "event": "bkfc-fight-night-bethlehem",
       "event_slug": "bkfc-fight-night-bethlehem",
       "date": "2026-10-09T00:00:00.000Z",
@@ -76,17 +87,6 @@
       "result": "W",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/lex-ludlow"
-    },
-    {
-      "event": "BKFC Fight Night Philly: Pague vs. Angelcor",
-      "event_slug": "bkfc-fight-night-philly-2025-03-21",
-      "date": "2025-03-21T20:00:00.000Z",
-      "method": "Decision (split)",
-      "round": 5,
-      "time": "2:00",
-      "opponent": "connor-mckenna",
-      "opponent_slug": "connor-mckenna",
-      "result": "W"
     }
   ],
   "sources": [
@@ -94,7 +94,7 @@
     "https://www.bkfc.com/fighters/lex-ludlow"
   ],
   "last_updated": "2026-07-31",
-  "elo": 1513,
+  "elo": 1535,
   "elo_peak": 1537,
   "history_last_verified": "2026-10-13T15:43:04.764Z"
 }

@@ -31,6 +31,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "TKO",
+      "round": 1,
+      "time": "2:00",
+      "opponent": "lex-ludlow",
+      "opponent_slug": "lex-ludlow",
+      "result": "L"
+    },
+    {
       "event": "bkfc-fight-night-bethlehem",
       "event_slug": "bkfc-fight-night-bethlehem",
       "date": "2026-10-09T00:00:00.000Z",
@@ -60,6 +71,6 @@
   ],
   "last_updated": "2026-10-11",
   "history_last_verified": "2026-10-11T14:46:30.221Z",
-  "elo": 1522,
+  "elo": 1499,
   "elo_peak": 1522
 }

@@ -31,6 +31,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "TKO",
+      "round": 2,
+      "time": "2:00",
+      "opponent": "jay-haas",
+      "opponent_slug": "jay-haas",
+      "result": "W"
+    },
+    {
       "event": "BKFC on DAZN - Hollywood",
       "event_slug": "bkfc-on-dazn-hollywood",
       "date": "2024-12-21T00:00:00.000Z",
@@ -81,24 +92,13 @@
       "result": "L",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/eduardo-peralta"
-    },
-    {
-      "event": "BKFC 33",
-      "event_slug": "bkfc-33-omaha-beltran-vs-alexander",
-      "date": "2022-11-18T00:00:00.000Z",
-      "method": "TKO",
-      "round": 5,
-      "time": "00:35",
-      "opponent": "Dakota Cochrane",
-      "opponent_slug": "dakota-cochrane",
-      "result": "L",
-      "source": "bkfc.com",
-      "source_url": "https://www.bkfc.com/fighters/eduardo-peralta"
     }
   ],
   "sources": [
     "https://www.bkfc.com/fighters/eduardo-peralta"
   ],
   "last_updated": "2026-04-17",
-  "history_last_verified": "2026-11-03T15:56:55.896Z"
+  "history_last_verified": "2026-11-03T15:56:55.896Z",
+  "elo": 1522,
+  "elo_peak": 1522
 }

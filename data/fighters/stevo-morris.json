@@ -30,6 +30,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-fight-night-hershey",
+      "event_slug": "bkfc-fight-night-hershey",
+      "date": "2026-12-04T00:00:00.000Z",
+      "method": "TKO",
+      "round": 1,
+      "time": "0:25",
+      "opponent": "elijah-harris",
+      "opponent_slug": "elijah-harris",
+      "result": "W"
+    },
+    {
       "event": "BKFC - Fight Night Hammond",
       "event_slug": "bkfc-fight-night-hammond",
       "date": "2026-06-26T00:00:00.000Z",
@@ -78,19 +89,6 @@
       "result": "W",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/stevo-morris"
-    },
-    {
-      "event": "Fight Night TAMPA",
-      "event_slug": "bkfc-tampa",
-      "date": "2021-12-09T00:00:00.000Z",
-      "method": "KO",
-      "round": 2,
-      "time": "01:43",
-      "opponent": "Jorge Gonzalez-Rolon",
-      "opponent_slug": "jorge-gonzalez-rolon",
-      "result": "W",
-      "source": "bkfc.com",
-      "source_url": "https://www.bkfc.com/fighters/stevo-morris"
     }
   ],
   "sources": [
@@ -98,7 +96,7 @@
     "https://www.bkfc.com/fighters/stevo-morris"
   ],
   "last_updated": "2026-07-31",
-  "elo": 1481,
-  "elo_peak": 1500,
+  "elo": 1504,
+  "elo_peak": 1504,
   "history_last_verified": "2026-08-04T10:37:32.188Z"
 }
