@@ -1,6 +1,6 @@
 {
   "event_slug": "bkfc-hollywood-3",
-  "generated_at": "2026-12-10T11:13:37.339Z",
+  "generated_at": "2026-12-11T11:12:56.815Z",
   "model_version": "0.1.0",
   "model_description": "Transparent factor-based scoring. Weights: BKFC record 18%, recent form 14%, KO rate 13%, age 12%, reach 10%, MMA background 8%, style matchup 8%, activity 7%, cut susceptibility 6%, strength of schedule 5%, experience 5%, height 4%. Combined via normalized weighted sum → logistic. Pseudo-bayesian record smoothing. Activity + cut susceptibility + strength-of-schedule derived from event history. Style matchup uses manually curated style_tags. Outputs: advantage_a/b (0-100 per fighter, sums to 100) and predictability (0-100 aggregate trust metric).",
   "bouts": [
@@ -9,14 +9,14 @@
       "fighter_a_slug": "bryce-henry",
       "fighter_b_slug": "clay-collard",
       "prediction": {
-        "prob_a": 0.4927,
-        "prob_b": 0.5073,
+        "prob_a": 0.5668,
+        "prob_b": 0.4332,
         "raw_score": -0.0113,
-        "favorite_slug": "clay-collard",
+        "favorite_slug": "bryce-henry",
         "confidence": "Low",
-        "advantage_a": 49,
-        "advantage_b": 51,
-        "predictability": 27,
+        "advantage_a": 57,
+        "advantage_b": 43,
+        "predictability": 37,
         "factors": [
           {
             "name": "ELO Rating",
@@ -91,8 +91,8 @@
             "display": "+7 fights Henry"
           }
         ],
-        "summary": "Model leans Collard 51/49. Edges on ko rate, activity.",
-        "market_adjusted": false
+        "summary": "Model leans Henry 57/43. Edges on elo rating, bkfc record, opponent quality, bkfc experience.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -131,21 +131,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5667914073547202,
+        "model_prob_b": 0.4332085926452798,
+        "market_fair_prob_a": 0.6574074074074073,
+        "market_fair_prob_b": 0.34259259259259256,
+        "edge_pct_a": -0.0906160000526871,
+        "edge_pct_b": 0.09061600005268722,
+        "edge_slug": "clay-collard",
+        "edge_pct": 0.0906160000526871
+      }
     },
     {
       "order": 2,
       "fighter_a_slug": "gorjan-slaveski",
       "fighter_b_slug": "joe-elmore",
       "prediction": {
-        "prob_a": 0.678,
-        "prob_b": 0.322,
+        "prob_a": 0.7205,
+        "prob_b": 0.2795,
         "raw_score": 0.2864,
         "favorite_slug": "gorjan-slaveski",
         "confidence": "Low",
-        "advantage_a": 68,
-        "advantage_b": 32,
-        "predictability": 42,
+        "advantage_a": 72,
+        "advantage_b": 28,
+        "predictability": 45,
         "factors": [
           {
             "name": "ELO Rating",
@@ -220,8 +229,8 @@
             "display": "+6 fights Elmore"
           }
         ],
-        "summary": "Model leans Slaveski 68/32. Edges on elo rating, recent form, bkfc record, ko rate.",
-        "market_adjusted": false
+        "summary": "Model leans Slaveski 72/28. Edges on elo rating, recent form, bkfc record, ko rate.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -260,7 +269,16 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.7204786216745452,
+        "model_prob_b": 0.27952137832545476,
+        "market_fair_prob_a": 0.7723880597014925,
+        "market_fair_prob_b": 0.22761194029850745,
+        "edge_pct_a": -0.05190943802694725,
+        "edge_pct_b": 0.05190943802694731,
+        "edge_slug": "joe-elmore",
+        "edge_pct": 0.05190943802694725
+      }
     },
     {
       "order": 3,
@@ -342,14 +360,14 @@
       "fighter_a_slug": "brandon-alfano",
       "fighter_b_slug": "alex-davis",
       "prediction": {
-        "prob_a": 0.578,
-        "prob_b": 0.422,
+        "prob_a": 0.6451,
+        "prob_b": 0.3549,
         "raw_score": 0.121,
         "favorite_slug": "brandon-alfano",
         "confidence": "Low",
-        "advantage_a": 58,
-        "advantage_b": 42,
-        "predictability": 31,
+        "advantage_a": 65,
+        "advantage_b": 35,
+        "predictability": 35,
         "factors": [
           {
             "name": "Recent Form",
@@ -433,8 +451,8 @@
             "display": "-4\" Davis"
           }
         ],
-        "summary": "Model leans Alfano 58/42. Edges on recent form, bkfc record.",
-        "market_adjusted": false
+        "summary": "Model leans Alfano 65/35. Edges on recent form, bkfc record.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -473,21 +491,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.6450503053911423,
+        "model_prob_b": 0.3549496946088577,
+        "market_fair_prob_a": 0.7270194986072424,
+        "market_fair_prob_b": 0.27298050139275765,
+        "edge_pct_a": -0.08196919321610008,
+        "edge_pct_b": 0.08196919321610008,
+        "edge_slug": "alex-davis",
+        "edge_pct": 0.08196919321610008
+      }
     },
     {
       "order": 5,
       "fighter_a_slug": "murat-kazgan",
       "fighter_b_slug": "israel-rodriguez",
       "prediction": {
-        "prob_a": 0.6273,
-        "prob_b": 0.3727,
+        "prob_a": 0.6585,
+        "prob_b": 0.3415,
         "raw_score": 0.2003,
         "favorite_slug": "murat-kazgan",
         "confidence": "Low",
-        "advantage_a": 63,
-        "advantage_b": 37,
-        "predictability": 41,
+        "advantage_a": 66,
+        "advantage_b": 34,
+        "predictability": 43,
         "factors": [
           {
             "name": "Recent Form",
@@ -562,8 +589,8 @@
             "display": "-1\" Rodriguez"
           }
         ],
-        "summary": "Model leans Kazgan 63/37. Edges on bkfc record, ko rate, activity, bkfc experience.",
-        "market_adjusted": false
+        "summary": "Model leans Kazgan 66/34. Edges on bkfc record, ko rate, activity, bkfc experience.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -602,21 +629,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.6584919226596981,
+        "model_prob_b": 0.34150807734030186,
+        "market_fair_prob_a": 0.696577243293247,
+        "market_fair_prob_b": 0.303422756706753,
+        "edge_pct_a": -0.03808532063354886,
+        "edge_pct_b": 0.03808532063354886,
+        "edge_slug": "israel-rodriguez",
+        "edge_pct": 0.03808532063354886
+      }
     },
     {
       "order": 6,
       "fighter_a_slug": "howard-davis",
       "fighter_b_slug": "elvin-brito",
       "prediction": {
-        "prob_a": 0.6346,
-        "prob_b": 0.3654,
+        "prob_a": 0.6747,
+        "prob_b": 0.3253,
         "raw_score": 0.2123,
         "favorite_slug": "howard-davis",
         "confidence": "High",
-        "advantage_a": 63,
-        "advantage_b": 37,
-        "predictability": 73,
+        "advantage_a": 67,
+        "advantage_b": 33,
+        "predictability": 75,
         "factors": [
           {
             "name": "ELO Rating",
@@ -727,8 +763,8 @@
             "display": "+6\" Davis"
           }
         ],
-        "summary": "Model leans Davis 63/37. Edges on elo rating, recent form, bkfc record, age.",
-        "market_adjusted": false
+        "summary": "Model leans Davis 67/33. Edges on elo rating, recent form, bkfc record, age.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -767,21 +803,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.6746824888593532,
+        "model_prob_b": 0.3253175111406468,
+        "market_fair_prob_a": 0.7236598890942698,
+        "market_fair_prob_b": 0.2763401109057301,
+        "edge_pct_a": -0.04897740023491659,
+        "edge_pct_b": 0.0489774002349167,
+        "edge_slug": "elvin-brito",
+        "edge_pct": 0.04897740023491659
+      }
     },
     {
       "order": 7,
       "fighter_a_slug": "leo-acanda",
       "fighter_b_slug": "justin-walters",
       "prediction": {
-        "prob_a": 0.355,
-        "prob_b": 0.645,
+        "prob_a": 0.5452,
+        "prob_b": 0.4548,
         "raw_score": -0.2297,
-        "favorite_slug": "justin-walters",
+        "favorite_slug": "leo-acanda",
         "confidence": "Low",
-        "advantage_a": 35,
-        "advantage_b": 65,
-        "predictability": 42,
+        "advantage_a": 55,
+        "advantage_b": 45,
+        "predictability": 29,
         "factors": [
           {
             "name": "Recent Form",
@@ -847,8 +892,8 @@
             "display": "+3 fights Walters"
           }
         ],
-        "summary": "Model leans Walters 65/35. Edges on ko rate, activity, opponent quality, bkfc experience.",
-        "market_adjusted": false
+        "summary": "Model leans Acanda 55/45. Edges on recent form, bkfc record.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -887,21 +932,30 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5452320895154619,
+        "model_prob_b": 0.45476791048453813,
+        "market_fair_prob_a": 0.7777777777777778,
+        "market_fair_prob_b": 0.2222222222222222,
+        "edge_pct_a": -0.23254568826231592,
+        "edge_pct_b": 0.23254568826231592,
+        "edge_slug": "justin-walters",
+        "edge_pct": 0.23254568826231592
+      }
     },
     {
       "order": 8,
       "fighter_a_slug": "francesco-ricchi",
       "fighter_b_slug": "zeb-vincent",
       "prediction": {
-        "prob_a": 0.4583,
-        "prob_b": 0.5417,
+        "prob_a": 0.572,
+        "prob_b": 0.428,
         "raw_score": -0.0643,
-        "favorite_slug": "zeb-vincent",
+        "favorite_slug": "francesco-ricchi",
         "confidence": "Low",
-        "advantage_a": 46,
-        "advantage_b": 54,
-        "predictability": 35,
+        "advantage_a": 57,
+        "advantage_b": 43,
+        "predictability": 32,
         "factors": [
           {
             "name": "ELO Rating",
@@ -985,8 +1039,8 @@
             "display": "Even"
           }
         ],
-        "summary": "Model leans Vincent 54/46. Edges on age, activity, opponent quality.",
-        "market_adjusted": false
+        "summary": "Model leans Ricchi 57/43. Edges on bkfc record, reach.",
+        "market_adjusted": true
       },
       "prop_markets": [
         {
@@ -1025,7 +1079,16 @@
           ]
         }
       ],
-      "edge": null
+      "edge": {
+        "model_prob_a": 0.5720055527033381,
+        "model_prob_b": 0.4279944472966619,
+        "market_fair_prob_a": 0.710987996306556,
+        "market_fair_prob_b": 0.28901200369344415,
+        "edge_pct_a": -0.13898244360321788,
+        "edge_pct_b": 0.13898244360321776,
+        "edge_slug": "zeb-vincent",
+        "edge_pct": 0.13898244360321788
+      }
     }
   ]
 }

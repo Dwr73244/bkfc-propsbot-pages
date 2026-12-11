@@ -3,13 +3,183 @@
   "event_date": "2026-12-11",
   "source": "consensus",
   "source_url": null,
-  "fetched_at": "2026-12-10T11:13:37.237Z",
-  "book_count": 4,
+  "fetched_at": "2026-12-11T11:12:56.719Z",
+  "book_count": 5,
   "books": [
     "bestfightodds",
     "kalshi",
     "polymarket",
+    "unibet",
     "xbet"
   ],
-  "bouts": []
+  "bouts": [
+    {
+      "fighter_a_slug": "bryce-henry",
+      "fighter_b_slug": "clay-collard",
+      "moneyline_a": -245,
+      "moneyline_b": 170,
+      "implied_prob_a": 0.71,
+      "implied_prob_b": 0.37,
+      "vig": 0.081,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -245,
+          -245
+        ],
+        "b": [
+          170,
+          170
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "gorjan-slaveski",
+      "fighter_b_slug": "joe-elmore",
+      "moneyline_a": -480,
+      "moneyline_b": 310,
+      "implied_prob_a": 0.828,
+      "implied_prob_b": 0.244,
+      "vig": 0.071,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -480,
+          -480
+        ],
+        "b": [
+          310,
+          310
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "brandon-alfano",
+      "fighter_b_slug": "alex-davis",
+      "moneyline_a": -360,
+      "moneyline_b": 240,
+      "implied_prob_a": 0.783,
+      "implied_prob_b": 0.294,
+      "vig": 0.077,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -360,
+          -360
+        ],
+        "b": [
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "murat-kazgan",
+      "fighter_b_slug": "israel-rodriguez",
+      "moneyline_a": -305,
+      "moneyline_b": 205,
+      "implied_prob_a": 0.753,
+      "implied_prob_b": 0.328,
+      "vig": 0.081,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -305,
+          -305
+        ],
+        "b": [
+          205,
+          205
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "howard-davis",
+      "fighter_b_slug": "elvin-brito",
+      "moneyline_a": -360,
+      "moneyline_b": 235,
+      "implied_prob_a": 0.783,
+      "implied_prob_b": 0.299,
+      "vig": 0.081,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -360,
+          -360
+        ],
+        "b": [
+          235,
+          235
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "leo-acanda",
+      "fighter_b_slug": "justin-walters",
+      "moneyline_a": -500,
+      "moneyline_b": 320,
+      "implied_prob_a": 0.833,
+      "implied_prob_b": 0.238,
+      "vig": 0.071,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -500,
+          -500
+        ],
+        "b": [
+          320,
+          320
+        ]
+      }
+    },
+    {
+      "fighter_a_slug": "francesco-ricchi",
+      "fighter_b_slug": "zeb-vincent",
+      "moneyline_a": -335,
+      "moneyline_b": 220,
+      "implied_prob_a": 0.77,
+      "implied_prob_b": 0.313,
+      "vig": 0.083,
+      "book_count": 2,
+      "books": [
+        "bestfightodds",
+        "unibet"
+      ],
+      "line_range": {
+        "a": [
+          -335,
+          -335
+        ],
+        "b": [
+          220,
+          220
+        ]
+      }
+    }
+  ]
 }
