@@ -3,7 +3,7 @@
   "event_date": "2026-12-11",
   "source": "consensus",
   "source_url": null,
-  "fetched_at": "2026-12-11T11:12:56.719Z",
+  "fetched_at": "2026-12-11T23:35:51.447Z",
   "book_count": 5,
   "books": [
     "bestfightodds",
@@ -136,11 +136,11 @@
     {
       "fighter_a_slug": "leo-acanda",
       "fighter_b_slug": "justin-walters",
-      "moneyline_a": -500,
-      "moneyline_b": 320,
-      "implied_prob_a": 0.833,
-      "implied_prob_b": 0.238,
-      "vig": 0.071,
+      "moneyline_a": -1000,
+      "moneyline_b": 550,
+      "implied_prob_a": 0.909,
+      "implied_prob_b": 0.154,
+      "vig": 0.063,
       "book_count": 2,
       "books": [
         "bestfightodds",
@@ -148,12 +148,12 @@
       ],
       "line_range": {
         "a": [
-          -500,
-          -500
+          -1000,
+          -1000
         ],
         "b": [
-          320,
-          320
+          550,
+          550
         ]
       }
     },

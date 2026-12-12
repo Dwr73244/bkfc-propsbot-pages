@@ -3,7 +3,7 @@
   "event_date": "2026-12-11",
   "source": "bestfightodds",
   "source_url": "https://www.bestfightodds.com/events/bare-knuckle-fc-4499",
-  "fetched_at": "2026-12-10T14:39:11.757Z",
+  "fetched_at": "2026-12-11T23:35:48.545Z",
   "bouts": [
     {
       "fighter_a_slug": "bryce-henry",
@@ -58,11 +58,11 @@
     {
       "fighter_a_slug": "leo-acanda",
       "fighter_b_slug": "justin-walters",
-      "moneyline_a": -500,
-      "moneyline_b": 320,
-      "implied_prob_a": 0.833,
-      "implied_prob_b": 0.238,
-      "vig": 0.071,
+      "moneyline_a": -1000,
+      "moneyline_b": 550,
+      "implied_prob_a": 0.909,
+      "implied_prob_b": 0.154,
+      "vig": 0.063,
       "book_count": 1
     },
     {

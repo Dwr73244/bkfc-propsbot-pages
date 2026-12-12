@@ -1,6 +1,6 @@
 {
   "event_slug": "bkfc-hollywood-3",
-  "generated_at": "2026-12-11T11:12:56.815Z",
+  "generated_at": "2026-12-11T23:35:51.510Z",
   "model_version": "0.1.0",
   "model_description": "Transparent factor-based scoring. Weights: BKFC record 18%, recent form 14%, KO rate 13%, age 12%, reach 10%, MMA background 8%, style matchup 8%, activity 7%, cut susceptibility 6%, strength of schedule 5%, experience 5%, height 4%. Combined via normalized weighted sum → logistic. Pseudo-bayesian record smoothing. Activity + cut susceptibility + strength-of-schedule derived from event history. Style matchup uses manually curated style_tags. Outputs: advantage_a/b (0-100 per fighter, sums to 100) and predictability (0-100 aggregate trust metric).",
   "bouts": [
@@ -819,14 +819,14 @@
       "fighter_a_slug": "leo-acanda",
       "fighter_b_slug": "justin-walters",
       "prediction": {
-        "prob_a": 0.5452,
-        "prob_b": 0.4548,
+        "prob_a": 0.58,
+        "prob_b": 0.42,
         "raw_score": -0.2297,
         "favorite_slug": "leo-acanda",
         "confidence": "Low",
-        "advantage_a": 55,
-        "advantage_b": 45,
-        "predictability": 29,
+        "advantage_a": 58,
+        "advantage_b": 42,
+        "predictability": 31,
         "factors": [
           {
             "name": "Recent Form",
@@ -892,7 +892,7 @@
             "display": "+3 fights Walters"
           }
         ],
-        "summary": "Model leans Acanda 55/45. Edges on recent form, bkfc record.",
+        "summary": "Model leans Acanda 58/42. Edges on recent form, bkfc record.",
         "market_adjusted": true
       },
       "prop_markets": [
@@ -933,14 +933,14 @@
         }
       ],
       "edge": {
-        "model_prob_a": 0.5452320895154619,
-        "model_prob_b": 0.45476791048453813,
-        "market_fair_prob_a": 0.7777777777777778,
-        "market_fair_prob_b": 0.2222222222222222,
-        "edge_pct_a": -0.23254568826231592,
-        "edge_pct_b": 0.23254568826231592,
+        "model_prob_a": 0.5800392390921317,
+        "model_prob_b": 0.41996076090786827,
+        "market_fair_prob_a": 0.8551269990592663,
+        "market_fair_prob_b": 0.14487300094073377,
+        "edge_pct_a": -0.2750877599671345,
+        "edge_pct_b": 0.2750877599671345,
         "edge_slug": "justin-walters",
-        "edge_pct": 0.23254568826231592
+        "edge_pct": 0.2750877599671345
       }
     },
     {
