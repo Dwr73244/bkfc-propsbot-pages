@@ -6,7 +6,7 @@
   "division": "Featherweight",
   "bkfc_record": {
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "draws": 0,
     "kos": null
   },
@@ -30,6 +30,19 @@
   },
   "bio": null,
   "last_5": [
+    {
+      "event": "BKFC 97",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "TKO",
+      "round": 2,
+      "time": "02:00",
+      "opponent": "Billy Gonzalez",
+      "opponent_slug": "billy-gonzalez",
+      "result": "L",
+      "source": "bkfc.com",
+      "source_url": "https://www.bkfc.com/fighters/angelo-colon"
+    },
     {
       "event": "bkfc-92",
       "event_slug": "bkfc-92",
@@ -72,7 +85,7 @@
     "https://www.bkfc.com/fighters/angelo-colon"
   ],
   "last_updated": "2026-07-31",
-  "history_last_verified": "2026-09-29T14:44:41.861Z",
+  "history_last_verified": "2026-12-14T08:19:29.694Z",
   "elo": 1478,
   "elo_peak": 1500
 }

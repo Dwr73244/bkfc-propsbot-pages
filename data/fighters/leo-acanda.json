@@ -31,6 +31,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-hollywood-3",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "TKO",
+      "round": 2,
+      "time": "1:09",
+      "opponent": "justin-walters",
+      "opponent_slug": "justin-walters",
+      "result": "W"
+    },
+    {
       "event": "BKFC - Fight Night Hollywood",
       "event_slug": "bkfc-fight-night-hollywood",
       "date": "2026-06-04T00:00:00.000Z",
@@ -49,5 +60,7 @@
   ],
   "last_updated": "2026-11-06",
   "stub": true,
-  "history_last_verified": "2026-11-12T16:42:58.386Z"
+  "history_last_verified": "2026-11-12T16:42:58.386Z",
+  "elo": 1520,
+  "elo_peak": 1520
 }

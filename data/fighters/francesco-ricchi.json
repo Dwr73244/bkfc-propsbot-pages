@@ -30,6 +30,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-hollywood-3",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "KO",
+      "round": 4,
+      "time": "1:38",
+      "opponent": "zeb-vincent",
+      "opponent_slug": "zeb-vincent",
+      "result": "W"
+    },
+    {
       "event": "BKFC 83",
       "event_slug": "bkfc-rome",
       "date": "2025-10-25T00:00:00.000Z",
@@ -78,19 +89,6 @@
       "opponent": "erick-lozano",
       "opponent_slug": "erick-lozano",
       "result": "L"
-    },
-    {
-      "event": "BKFC 34",
-      "event_slug": "bkfc-34-hollywood",
-      "date": "2022-12-03T00:00:00.000Z",
-      "method": "KO",
-      "round": 3,
-      "time": "01:48",
-      "opponent": "David Mundell",
-      "opponent_slug": "david-mundell",
-      "result": "L",
-      "source": "bkfc.com",
-      "source_url": "https://www.bkfc.com/fighters/francesco-ricchi"
     }
   ],
   "sources": [
@@ -98,7 +96,7 @@
     "https://www.bkfc.com/fighters/francesco-ricchi"
   ],
   "last_updated": "2026-07-31",
-  "elo": 1478,
+  "elo": 1500,
   "elo_peak": 1500,
   "history_last_verified": "2026-09-05T11:46:27.682Z"
 }

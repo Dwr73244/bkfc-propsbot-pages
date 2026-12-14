@@ -31,6 +31,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-hollywood-3",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "KO",
+      "round": 1,
+      "time": "0:44",
+      "opponent": "alex-davis",
+      "opponent_slug": "alex-davis",
+      "result": "W"
+    },
+    {
       "event": "BKFC - Fight Night Hollywood",
       "event_slug": "bkfc-fight-night-hollywood",
       "date": "2026-06-04T00:00:00.000Z",
@@ -48,5 +59,7 @@
     "https://www.bkfc.com/fighters/brandon-alfano"
   ],
   "last_updated": "2026-04-17",
-  "history_last_verified": "2026-11-28T16:45:29.794Z"
+  "history_last_verified": "2026-11-28T16:45:29.794Z",
+  "elo": 1521,
+  "elo_peak": 1521
 }

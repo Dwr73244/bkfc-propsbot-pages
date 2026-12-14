@@ -30,6 +30,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-hollywood-3",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "TKO",
+      "round": 2,
+      "time": "0:59",
+      "opponent": "joe-elmore",
+      "opponent_slug": "joe-elmore",
+      "result": "W"
+    },
+    {
       "event": "BKFC 35 Myrtle Beach: Cedeno vs. Slaveski",
       "event_slug": "bkfc-35",
       "date": "2023-01-27T20:00:00.000Z",
@@ -45,6 +56,6 @@
     "https://en.wikipedia.org/wiki/2023_in_Bare_Knuckle_Fighting_Championship"
   ],
   "last_updated": "2026-04-17",
-  "elo": 1522,
-  "elo_peak": 1522
+  "elo": 1541,
+  "elo_peak": 1541
 }

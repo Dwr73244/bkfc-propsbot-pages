@@ -31,6 +31,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-hollywood-3",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "TKO",
+      "round": 3,
+      "time": "2:00",
+      "opponent": "bryce-henry",
+      "opponent_slug": "bryce-henry",
+      "result": "L"
+    },
+    {
       "event": "bkfc-fight-night-sturgis",
       "event_slug": "bkfc-fight-night-sturgis",
       "date": "2026-08-08T00:00:00.000Z",
@@ -46,7 +57,7 @@
     "https://www.bkfc.com/fighters/clay-collard"
   ],
   "last_updated": "2026-08-15",
-  "elo": 1522,
+  "elo": 1504,
   "elo_peak": 1522,
   "record_source": "tracked-events",
   "record_verified": "2026-08-09"

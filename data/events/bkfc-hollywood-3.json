@@ -23,7 +23,12 @@
       "title_fight": false,
       "title_name": null,
       "scheduled_rounds": 5,
-      "result": null
+      "result": {
+        "winner_slug": "bryce-henry",
+        "method": "TKO",
+        "round": 3,
+        "time": "2:00"
+      }
     },
     {
       "order": 2,
@@ -34,7 +39,12 @@
       "title_fight": false,
       "title_name": null,
       "scheduled_rounds": 5,
-      "result": null
+      "result": {
+        "winner_slug": "gorjan-slaveski",
+        "method": "TKO",
+        "round": 2,
+        "time": "0:59"
+      }
     },
     {
       "order": 3,
@@ -56,7 +66,12 @@
       "title_fight": false,
       "title_name": null,
       "scheduled_rounds": 5,
-      "result": null
+      "result": {
+        "winner_slug": "brandon-alfano",
+        "method": "KO",
+        "round": 1,
+        "time": "0:44"
+      }
     },
     {
       "order": 5,
@@ -67,7 +82,12 @@
       "title_fight": false,
       "title_name": null,
       "scheduled_rounds": 5,
-      "result": null
+      "result": {
+        "winner_slug": "murat-kazgan",
+        "method": "KO",
+        "round": 1,
+        "time": "1:41"
+      }
     },
     {
       "order": 6,
@@ -78,7 +98,12 @@
       "title_fight": false,
       "title_name": null,
       "scheduled_rounds": 5,
-      "result": null
+      "result": {
+        "winner_slug": null,
+        "method": "Majority Draw",
+        "round": 5,
+        "time": "2:00"
+      }
     },
     {
       "order": 7,
@@ -89,7 +114,12 @@
       "title_fight": false,
       "title_name": null,
       "scheduled_rounds": 5,
-      "result": null
+      "result": {
+        "winner_slug": "leo-acanda",
+        "method": "TKO",
+        "round": 2,
+        "time": "1:09"
+      }
     },
     {
       "order": 8,
@@ -100,12 +130,17 @@
       "title_fight": false,
       "title_name": null,
       "scheduled_rounds": 5,
-      "result": null
+      "result": {
+        "winner_slug": "francesco-ricchi",
+        "method": "KO",
+        "round": 4,
+        "time": "1:38"
+      }
     }
   ],
   "sources": [
     "https://www.bkfc.com/events/bkfc-hollywood-3"
   ],
-  "last_updated": "2026-11-13",
+  "last_updated": "2026-12-14",
   "needs_card_population": false
 }

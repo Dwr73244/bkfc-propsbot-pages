@@ -30,6 +30,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-hollywood-3",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "KO",
+      "round": 1,
+      "time": "1:41",
+      "opponent": "israel-rodriguez",
+      "opponent_slug": "israel-rodriguez",
+      "result": "W"
+    },
+    {
       "event": "bkfc-93-hollywood",
       "event_slug": "bkfc-93-hollywood",
       "date": "2026-09-11T00:00:00.000Z",
@@ -70,7 +81,7 @@
     "https://www.bkfc.com/fighters/murat-kazgan"
   ],
   "last_updated": "2026-07-31",
-  "elo": 1499,
+  "elo": 1521,
   "elo_peak": 1522,
   "history_last_verified": "2026-10-11T14:46:41.312Z"
 }

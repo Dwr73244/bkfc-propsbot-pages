@@ -30,6 +30,17 @@
   "bio": null,
   "last_5": [
     {
+      "event": "bkfc-hollywood-3",
+      "event_slug": "bkfc-hollywood-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "method": "TKO",
+      "round": 3,
+      "time": "2:00",
+      "opponent": "clay-collard",
+      "opponent_slug": "clay-collard",
+      "result": "W"
+    },
+    {
       "event": "BKFC - Fight Night Mohegan Sun",
       "event_slug": "bkfc-fight-night-mohegan-sun-2",
       "date": "2026-08-21T00:00:00.000Z",
@@ -78,17 +89,6 @@
       "result": "W",
       "source": "bkfc.com",
       "source_url": "https://www.bkfc.com/fighters/bryce-henry"
-    },
-    {
-      "event": "BKFC 57: Palomino vs. Trout",
-      "event_slug": "bkfc-57",
-      "date": "2024-02-02T20:00:00.000Z",
-      "method": "TKO",
-      "round": 2,
-      "time": "2:00",
-      "opponent": "robbie-peralta",
-      "opponent_slug": "robbie-peralta",
-      "result": "W"
     }
   ],
   "sources": [
@@ -97,7 +97,7 @@
     "https://www.bkfc.com/fighters/bryce-henry"
   ],
   "last_updated": "2026-07-31",
-  "elo": 1585,
-  "elo_peak": 1585,
+  "elo": 1603,
+  "elo_peak": 1603,
   "history_last_verified": "2026-09-16T13:16:36.556Z"
 }
