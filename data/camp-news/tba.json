@@ -1,15 +1,7 @@
 {
   "slug": "tba",
-  "fetched_at": "2026-12-31T11:19:44.143Z",
+  "fetched_at": "2027-01-01T11:19:31.796Z",
   "gym": null,
   "coach": null,
-  "news": [
-    {
-      "title": "Sherrard Girls Varsity Basketball vs. Camp Point Central - MaxPreps",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQenZVMEEwTWxfVUh1OGRweXVQVDVvODFpT2N0NG9vLWk4N2dub2wyN0lZZER6MlByN2FUbkdWU1U4NVdrY2EtUnEzUkhDSWYtaWdmZThLVzdSOUJZeXVuejlvWU9OVHZBUFlRbEFhU0hrbVlqNVU0aDIwVm9RZDBMT01uLUJDdmZZa0kza0RoVml3WlJxNHFkYWhLcTV2RTJpRmllX0ZrWHBxenNoa2hBNmkzN3RMX3ZjU0lTT0UxeWhOUXpOdDJ6NjI5cw?oc=5",
-      "source": "MaxPreps",
-      "date": "2026-12-29",
-      "snippet": "Sherrard Girls Varsity Basketball vs. Camp Point Central MaxPreps"
-    }
-  ]
+  "news": []
 }
